@@ -88,6 +88,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [agent-manager-skill](./plugins/agent-manager-skill)
 - [conductor-orchestrator-superpowers](./plugins/conductor-orchestrator-superpowers)
 - [context-mode](./plugins/context-mode)
+- [pitstop](https://github.com/jackpas23/pitstop) — Claude Code plugin for bounded `/compact` and turn-boundary handoffs; a Python CLI also queues everyday or coding tasks. Install: `claude plugin install pitstop --marketplace jackpas23/pitstop`.
 - [Claude Forge](https://github.com/sangrokjung/claude-forge) — oh-my-zsh for Claude Code: 11 agents, 36 commands, 15 skills, 14 hooks, 6-layer security. Install in 5 min.
 - [claude-memory-manager](https://github.com/WhymustIhaveaname/claude-memory-manager) - Global memory tier for Claude Code. Stores cross-project memories in ~/.claude/memory/, injects them via SessionStart hook. Includes a web UI for managing all memory files without digging through directories.
 - [ultraship](./plugins/ultraship)
